@@ -1,0 +1,33 @@
+body {
+  background-image: url("hatter.jpg");
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+}
+
+article {
+  display: grid;
+  grid-template-columns: 1fr 4fr 1fr;
+  grid-template-areas: 
+    "h h h"
+    "n s as";
+}
+
+header {
+  background-color: rgb(1, 165, 165);
+  grid-area: h;
+}
+
+nav {
+  grid-area: n;
+}
+
+section {
+  grid-area: s;
+}
+
+aside {
+  grid-area: as;
+}
